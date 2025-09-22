@@ -1,4 +1,5 @@
 class PongGame
+attr_reader :x, :y
   def render_game
     render_background
     render_score

@@ -1,6 +1,9 @@
 # Constructor and main #tick method for the game runner class which is set
 # to `args.state.game` in `main.rb`.
 class PongGame
+
+  attr_reader :paddles , :ball
+
   def initialize(args)
     @args = args
     @state = args.state

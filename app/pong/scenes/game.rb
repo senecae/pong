@@ -6,11 +6,13 @@ class PongGame
     end.to_h
 
     @score = { left: 0, right: 0 }
+    ai_init
   end
 
   def game_tick
     handle_keyboard_inputs
     handle_scoring(@ball.tick(@paddles))
+    ai_tick
   end
 
   def handle_scoring(out_of_bounds)

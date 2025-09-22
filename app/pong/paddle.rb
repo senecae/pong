@@ -1,4 +1,7 @@
 class Paddle
+
+  attr_reader :y, :x
+  
   def initialize(side, screen_width, screen_height)
     @side = side
     @screen_height = screen_height
